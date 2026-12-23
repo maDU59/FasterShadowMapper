@@ -13,4 +13,4 @@ plugins {
 }
 
 // Should match your modid
-rootProject.name = 'fism'
+rootProject.name = 'fastershadowmapper'
